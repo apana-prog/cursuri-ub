@@ -1,5 +1,5 @@
 {
-  "construit": "2026-11-29",
+  "construit": "2026-11-30",
   "discipline": [
     {
       "cod": "UB_ISP",
@@ -13,7 +13,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul I",
         "en": "Public Health Services and Policies (BSc), Year I"
       },
-      "afirmatii_publicate": 421,
+      "afirmatii_publicate": 423,
       "titlu": {
         "ro": "Introducere în sănătate publică",
         "en": "Introduction to Public Health"
@@ -27,7 +27,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 12,
+      "unitati_publicate": 14,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -42,7 +42,9 @@
           "C06": "0d74486a79e7f246",
           "C07": "3f84899e40ef6a56",
           "LP04": "1f1ed5c59b75ba33",
-          "C08": "8db9f9b4fb6a4978"
+          "C08": "8db9f9b4fb6a4978",
+          "C09": "fa544679199d5cbd",
+          "LP05": "e64d7970f364dd60"
         }
       }
     },
@@ -58,7 +60,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul II",
         "en": "Public Health Services and Policies (BSc), Year II"
       },
-      "afirmatii_publicate": 357,
+      "afirmatii_publicate": 365,
       "titlu": {
         "ro": "Management strategic în sănătate",
         "en": "Strategic Management in Health Care"
@@ -72,7 +74,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 12,
+      "unitati_publicate": 14,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -87,7 +89,9 @@
           "C06": "3f993d139e41d15e",
           "C07": "006edc83f60b1f5a",
           "LP04": "1c8fd763bd4545a6",
-          "C08": "b204be214e845e46"
+          "C08": "b204be214e845e46",
+          "C09": "3ba1cf6262a4b982",
+          "LP05": "e6defb808e778297"
         }
       }
     }
