@@ -1,5 +1,5 @@
 {
-  "construit": "2026-11-30",
+  "construit": "2026-12-01",
   "discipline": [
     {
       "cod": "UB_ISP",
@@ -50,7 +50,7 @@
     },
     {
       "cod": "UB_MSSS",
-      "pagini": 32,
+      "pagini": 33,
       "widgets": 3,
       "institutie": {
         "ro": "Universitatea din București",
