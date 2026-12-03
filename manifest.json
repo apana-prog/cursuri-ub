@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-02",
+  "construit": "2026-12-03",
   "discipline": [
     {
       "cod": "UB_ISP",
@@ -13,7 +13,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul I",
         "en": "Public Health Services and Policies (BSc), Year I"
       },
-      "afirmatii_publicate": 423,
+      "afirmatii_publicate": 466,
       "titlu": {
         "ro": "Introducere în sănătate publică",
         "en": "Introduction to Public Health"
@@ -60,7 +60,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul II",
         "en": "Public Health Services and Policies (BSc), Year II"
       },
-      "afirmatii_publicate": 397,
+      "afirmatii_publicate": 446,
       "titlu": {
         "ro": "Management strategic în sănătate",
         "en": "Strategic Management in Health Care"
