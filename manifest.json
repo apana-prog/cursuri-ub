@@ -3,7 +3,7 @@
   "discipline": [
     {
       "cod": "UB_ISP",
-      "pagini": 35,
+      "pagini": 36,
       "widgets": 1,
       "institutie": {
         "ro": "Universitatea din București",
@@ -50,7 +50,7 @@
     },
     {
       "cod": "UB_MSSS",
-      "pagini": 35,
+      "pagini": 36,
       "widgets": 3,
       "institutie": {
         "ro": "Universitatea din București",
@@ -60,7 +60,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul II",
         "en": "Public Health Services and Policies (BSc), Year II"
       },
-      "afirmatii_publicate": 446,
+      "afirmatii_publicate": 448,
       "titlu": {
         "ro": "Management strategic în sănătate",
         "en": "Strategic Management in Health Care"
@@ -74,7 +74,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 14,
+      "unitati_publicate": 15,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -91,7 +91,8 @@
           "LP04": "1c8fd763bd4545a6",
           "C08": "b204be214e845e46",
           "C09": "3ba1cf6262a4b982",
-          "LP05": "e6defb808e778297"
+          "LP05": "e6defb808e778297",
+          "C10": "cde93fb8cac21f05"
         }
       }
     }
