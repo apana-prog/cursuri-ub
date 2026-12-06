@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-05",
+  "construit": "2026-12-06",
   "discipline": [
     {
       "cod": "UB_ISP",
@@ -27,7 +27,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 14,
+      "unitati_publicate": 15,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -44,7 +44,8 @@
           "LP04": "1f1ed5c59b75ba33",
           "C08": "8db9f9b4fb6a4978",
           "C09": "fa544679199d5cbd",
-          "LP05": "e64d7970f364dd60"
+          "LP05": "e64d7970f364dd60",
+          "C10": "691d80a338fb6959"
         }
       }
     },
