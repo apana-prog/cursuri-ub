@@ -1,9 +1,9 @@
 {
-  "construit": "2026-12-11",
+  "construit": "2026-12-12",
   "discipline": [
     {
       "cod": "UB_ISP",
-      "pagini": 37,
+      "pagini": 39,
       "widgets": 1,
       "institutie": {
         "ro": "Universitatea din București",
@@ -31,27 +31,27 @@
       "unitati_total": 21,
       "amprente": {
         "ro": {
-          "C01": "660a89ecfc61e2ce",
-          "LP01": "aff663e8b844b80b",
-          "C02": "6266f566620acf5f",
-          "C03": "f4f7ed97a7ecfa72",
-          "LP02": "0b3f35e8cb577b2b",
-          "C04": "9f9ada6175c058d8",
-          "C05": "fe749b6086bcc135",
+          "C01": "53203fc3dafa58eb",
+          "LP01": "fad6ae6b92380af8",
+          "C02": "6cf4d3633af1c0b6",
+          "C03": "641f6df5d2b6534f",
+          "LP02": "ec28f16750cf561b",
+          "C04": "f9a8804cf3c1b688",
+          "C05": "5569db87ce17af9b",
           "LP03": "f667e179b47f97bb",
           "C06": "0d74486a79e7f246",
-          "C07": "3f84899e40ef6a56",
+          "C07": "2f3f1e81f6a227ad",
           "LP04": "1f1ed5c59b75ba33",
-          "C08": "8db9f9b4fb6a4978",
-          "C09": "fa544679199d5cbd",
-          "LP05": "e64d7970f364dd60",
-          "C10": "c319f35df3662996"
+          "C08": "2fb615ec11e237f1",
+          "C09": "80773dab76489360",
+          "LP05": "20802e316a3a093a",
+          "C10": "c9d3961816c35268"
         }
       }
     },
     {
       "cod": "UB_MSSS",
-      "pagini": 37,
+      "pagini": 39,
       "widgets": 3,
       "institutie": {
         "ro": "Universitatea din București",
@@ -61,7 +61,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul II",
         "en": "Public Health Services and Policies (BSc), Year II"
       },
-      "afirmatii_publicate": 484,
+      "afirmatii_publicate": 504,
       "titlu": {
         "ro": "Management strategic în sănătate",
         "en": "Strategic Management in Health Care"
@@ -75,25 +75,27 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 15,
+      "unitati_publicate": 17,
       "unitati_total": 21,
       "amprente": {
         "ro": {
-          "C01": "73677da8f4dd365b",
-          "LP01": "d3ba03d47734111e",
-          "C02": "38b6353cd6930df4",
-          "C03": "3bb266095af41fc4",
-          "LP02": "2b2b781cf7a651a8",
-          "C04": "617e0ea0f837892a",
-          "C05": "d9a33686e4361713",
-          "LP03": "c3bab47b7680ff08",
-          "C06": "3f993d139e41d15e",
-          "C07": "006edc83f60b1f5a",
-          "LP04": "1c8fd763bd4545a6",
-          "C08": "b204be214e845e46",
-          "C09": "3ba1cf6262a4b982",
-          "LP05": "e6defb808e778297",
-          "C10": "cde93fb8cac21f05"
+          "C01": "f5c63f37322e6e95",
+          "LP01": "b6c4e157f6e45755",
+          "C02": "9198acb54fd0a570",
+          "C03": "b17e1fb7a7372992",
+          "LP02": "c81551f9023e07d6",
+          "C04": "456eabb44071ab87",
+          "C05": "6bf90085fa548900",
+          "LP03": "ca7e018b3300ff4f",
+          "C06": "087cb839fd040924",
+          "C07": "d8e3d48d4afe60e8",
+          "LP04": "b24ceea51343b614",
+          "C08": "8ce2002822b9c8ad",
+          "C09": "d52b4d10b3e9fd74",
+          "LP05": "34bb365db5f04f87",
+          "C10": "0b79547134580146",
+          "C11": "d1cbab169e66ac9e",
+          "LP06": "b7940540f3c9e5de"
         }
       }
     }
