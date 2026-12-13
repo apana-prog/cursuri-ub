@@ -1,5 +1,5 @@
 {
-  "construit": "2026-12-12",
+  "construit": "2026-12-13",
   "discipline": [
     {
       "cod": "UB_ISP",
@@ -13,7 +13,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul I",
         "en": "Public Health Services and Policies (BSc), Year I"
       },
-      "afirmatii_publicate": 536,
+      "afirmatii_publicate": 541,
       "titlu": {
         "ro": "Introducere în sănătate publică",
         "en": "Introduction to Public Health"
@@ -27,7 +27,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 15,
+      "unitati_publicate": 17,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -45,7 +45,9 @@
           "C08": "2fb615ec11e237f1",
           "C09": "80773dab76489360",
           "LP05": "20802e316a3a093a",
-          "C10": "c9d3961816c35268"
+          "C10": "c9d3961816c35268",
+          "C11": "85fbdb3db18968e2",
+          "LP06": "061b781b85cc4654"
         }
       }
     },
