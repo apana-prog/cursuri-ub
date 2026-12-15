@@ -1,9 +1,9 @@
 {
-  "construit": "2026-12-14",
+  "construit": "2026-12-15",
   "discipline": [
     {
       "cod": "UB_ISP",
-      "pagini": 39,
+      "pagini": 40,
       "widgets": 1,
       "institutie": {
         "ro": "Universitatea din București",
@@ -63,7 +63,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul II",
         "en": "Public Health Services and Policies (BSc), Year II"
       },
-      "afirmatii_publicate": 504,
+      "afirmatii_publicate": 550,
       "titlu": {
         "ro": "Management strategic în sănătate",
         "en": "Strategic Management in Health Care"
