@@ -3,7 +3,7 @@
   "discipline": [
     {
       "cod": "UB_ISP",
-      "pagini": 38,
+      "pagini": 41,
       "widgets": 1,
       "institutie": {
         "ro": "Universitatea din București",
@@ -13,7 +13,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul I",
         "en": "Public Health Services and Policies (BSc), Year I"
       },
-      "afirmatii_publicate": 466,
+      "afirmatii_publicate": 609,
       "titlu": {
         "ro": "Introducere în sănătate publică",
         "en": "Introduction to Public Health"
@@ -27,7 +27,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 14,
+      "unitati_publicate": 17,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -44,13 +44,16 @@
           "LP04": "1f1ed5c59b75ba33",
           "C08": "2fb615ec11e237f1",
           "C09": "80773dab76489360",
-          "LP05": "8d640631d3adf054"
+          "LP05": "8d640631d3adf054",
+          "C10": "3c6a4574767718ba",
+          "C11": "c6f80fc3ca923ae5",
+          "LP06": "5482cd099ff8abf3"
         }
       }
     },
     {
       "cod": "UB_MSSS",
-      "pagini": 38,
+      "pagini": 41,
       "widgets": 3,
       "institutie": {
         "ro": "Universitatea din București",
@@ -60,7 +63,7 @@
         "ro": "Servicii și politici de sănătate publică (licență), anul II",
         "en": "Public Health Services and Policies (BSc), Year II"
       },
-      "afirmatii_publicate": 446,
+      "afirmatii_publicate": 550,
       "titlu": {
         "ro": "Management strategic în sănătate",
         "en": "Strategic Management in Health Care"
@@ -74,7 +77,7 @@
         "en": ""
       },
       "an_universitar": "2026–2027",
-      "unitati_publicate": 14,
+      "unitati_publicate": 17,
       "unitati_total": 21,
       "amprente": {
         "ro": {
@@ -91,7 +94,10 @@
           "LP04": "b24ceea51343b614",
           "C08": "c0fa7bc7042b2a74",
           "C09": "d52b4d10b3e9fd74",
-          "LP05": "1ae9983292ff6a91"
+          "LP05": "1ae9983292ff6a91",
+          "C10": "d318df10938fcd80",
+          "C11": "07a5feb83a751456",
+          "LP06": "29fb2d136a947c3a"
         }
       }
     }
